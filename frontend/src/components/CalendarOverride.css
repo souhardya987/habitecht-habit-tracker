@@ -1,0 +1,23 @@
+
+
+.react-calendar {
+  width: 100%;
+  border: 1px solid #3f3f46; /* zinc-700 */
+  background: #18181b; /* zinc-900 */
+  border-radius: 8px;
+}
+
+.react-calendar__tile {
+  border-radius: 4px;
+}
+
+/* Heatmap colors */
+.tile-done {
+  background-color: #166534; /* green-800 */
+}
+.tile-missed {
+  background-color: #991b1b; /* red-800 */
+}
+.tile-done:hover, .tile-missed:hover {
+  background-color: #52525b; /* zinc-600 */
+}
